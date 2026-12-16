@@ -30,7 +30,6 @@ body.tema-comandas-claro {
   margin-right: auto;
 }
 
-/* Cabeçalho compacto com métricas integradas */
 .comandas-header {
   display: flex;
   justify-content: space-between;
@@ -112,7 +111,6 @@ body.tema-comandas-claro {
   border-color: #dc2626;
 }
 
-/* Workspace em 2 colunas: Esquerda (Nova Comanda) | Direita (Pedidos) */
 .pdv-workspace {
   display: grid;
   grid-template-columns: 420px 1fr;
@@ -120,7 +118,6 @@ body.tema-comandas-claro {
   align-items: start;
 }
 
-/* Painel esquerdo: Nova Comanda */
 .novo-pedido-card {
   background: rgba(18, 15, 14, 0.74);
   backdrop-filter: blur(16px);
@@ -155,7 +152,6 @@ body.tema-comandas-claro {
   border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-/* Abas de categoria */
 .categorias-tabs {
   display: flex;
   flex-wrap: wrap;
@@ -184,7 +180,6 @@ body.tema-comandas-claro {
   color: #1c1612;
 }
 
-/* Grid compacto de produtos */
 .produtos-lista-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -252,7 +247,6 @@ body.tema-comandas-claro {
   flex-shrink: 0;
 }
 
-/* Carrinho da comanda atual */
 .carrinho-comanda {
   background: rgba(10, 9, 8, 0.68);
   border: 1px solid rgba(255, 255, 255, 0.14);
@@ -341,7 +335,6 @@ body.tema-comandas-claro {
   color: #fde68a;
 }
 
-/* Formulário empilhado na coluna esquerda */
 .form-pedido {
   display: flex;
   flex-direction: column;
@@ -395,7 +388,6 @@ body.tema-comandas-claro {
   transform: none;
 }
 
-/* Painel direito: 3 colunas de comandas logo no topo */
 .quadro-pedidos {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -568,7 +560,6 @@ body.tema-comandas-claro {
   color: #ffffff;
 }
 
-/* Scrollbar discreta */
 .produtos-lista-grid,
 .carrinho-itens {
   scrollbar-width: thin;
@@ -592,7 +583,6 @@ body.tema-comandas-claro {
   border-radius: 999px;
 }
 
-/* Responsividade */
 @media (max-width: 1180px) {
   .pdv-workspace {
     grid-template-columns: 1fr;
