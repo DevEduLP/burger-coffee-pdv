@@ -43,7 +43,6 @@ body.tema-comandas-claro {
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 18px;
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
 }
 
 .header-brand h1 {
@@ -132,7 +131,6 @@ body.tema-comandas-claro {
   display: flex;
   flex-direction: column;
   gap: 14px;
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
   min-width: 0;
 }
 
@@ -416,7 +414,6 @@ body.tema-comandas-claro {
   flex-direction: column;
   gap: 12px;
   min-height: 540px;
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
 }
 
 .coluna-header {
