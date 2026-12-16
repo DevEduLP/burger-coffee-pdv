@@ -34,12 +34,12 @@ Aplicação web desenvolvida em React para simulação de gestão de comandas, p
 ## Como rodar o projeto localmente
 1. Clone o repositório:
    ```bash
-   git clone burger-coffee-pdv
+   git clone [https://github.com/DevEduLP/burger-coffee-pdv.git](https://github.com/DevEduLP/burger-coffee-pdv.git)
    ```
 
 2. Acesse a pasta do projeto:
    ```bash
-   cd burger-coffee-pdv-main
+   cd burger-coffee-pdv
    ```
 
 3. Instale as dependências:
