@@ -34,14 +34,12 @@ html, body {
     background-repeat: no-repeat;
 }
 
-/* Responsividade para celulares */
 @media (max-width: 480px) {
     .auth-page {
         padding: 16px 12px;
     }
 }
 
-/* Telas muito baixas (ex: celular na horizontal) */
 @media (max-height: 620px) {
     .auth-page {
         align-items: flex-start;
