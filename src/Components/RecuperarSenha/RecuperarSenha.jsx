@@ -14,7 +14,6 @@ function RecuperarSenha() {
 
     setEnviando(true);
 
-    // Simula uma chamada de API / envio de código
     setTimeout(() => {
       setEnviando(false);
       setEnviado(true);
