@@ -18,7 +18,7 @@ Aplicação web desenvolvida em React para simulação de gestão de comandas, p
 ### Tela de Registro
 ![Tela de Registro](./public/screenshots/registro.png)
 
-### Painel de Comandas e Resumo de Métricas
+### Painel de Comandas
 ![Painel de Comandas](./public/screenshots/comandas.png)
 
 ### Recuperação de Senha
